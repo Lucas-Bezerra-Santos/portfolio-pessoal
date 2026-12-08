@@ -1,3 +1,5 @@
+/* biome-ignore-all lint/style/noDescendingSpecificity: CSS Module component selectors are scoped and intentionally grouped by component, not global specificity. */
+
 .skipLink {
   position: fixed;
   z-index: 50;
@@ -1404,6 +1406,7 @@
   }
   .mapNode:nth-of-type(3),
   .mapNode:nth-of-type(4) {
+    /* biome-ignore lint/complexity/noImportantStyles: This overrides the base inline-positioning rule for these two diagram nodes at this breakpoint. */
     top: 71% !important;
   }
   .mapCore {
