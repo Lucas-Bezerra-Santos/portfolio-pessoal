@@ -17,7 +17,7 @@ export const content = {
     ctaEmail: 'Fale comigo',
     location: 'Icó, CE · Brasil',
     platformGroup: 'Plataforma educacional · modernização',
-    workflowGroup: 'Fluxo de progressão · contribuição em um projeto',
+    workflowGroup: 'Fluxo de progressão · contribuição em cinco projetos',
     ecosystem: 'pessoas alcançadas pelo ecossistema',
     apps: 'aplicações modernizadas',
     issues: 'issues especificadas',
