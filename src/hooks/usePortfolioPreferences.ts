@@ -22,16 +22,16 @@ export function usePortfolioPreferences() {
     document.documentElement.lang = language === 'pt' ? 'pt-BR' : 'en'
     document.title =
       language === 'pt'
-        ? 'Lucas Bezerra — Engenharia Full Stack'
-        : 'Lucas Bezerra — Full-Stack Software Engineering'
+        ? 'Lucas Bezerra dos Santos — Engenharia Full Stack'
+        : 'Lucas Bezerra dos Santos — Full-Stack Software Engineering'
 
     document
       .querySelector('meta[name="description"]')
       ?.setAttribute(
         'content',
         language === 'pt'
-          ? 'Lucas Bezerra — Engenheiro de Software Sênior full stack com experiência em AWS, observabilidade e analytics.'
-          : 'Lucas Bezerra — Senior full-stack Software Engineer with experience in AWS, observability, and analytics.'
+          ? 'Lucas Bezerra dos Santos — Engenheiro de Software Sênior full stack com experiência em AWS, observabilidade e analytics.'
+          : 'Lucas Bezerra dos Santos — Senior full-stack Software Engineer with experience in AWS, observability, and analytics.'
       )
     window.localStorage.setItem(LANGUAGE_STORAGE_KEY, language)
   }, [language])

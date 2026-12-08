@@ -21,9 +21,9 @@ function App() {
           {t.skip}
         </a>
         <header className={styles.header}>
-          <a className={styles.brand} href="#top" aria-label="Lucas Bezerra — início">
+          <a className={styles.brand} href="#top" aria-label="Lucas Bezerra dos Santos — início">
             <span className={styles.brandMark}>LB</span>
-            <span className={styles.brandName}>Lucas Bezerra</span>
+            <span className={styles.brandName}>Lucas Bezerra dos Santos</span>
           </a>
           <nav
             id="primary-navigation"
@@ -73,7 +73,7 @@ function App() {
           <a className={styles.footerBrand} href="#top">
             LB<span>.</span>
           </a>
-          <span>© {new Date().getFullYear()} Lucas Bezerra</span>
+          <span>© {new Date().getFullYear()} Lucas Bezerra dos Santos</span>
           <span>{t.footer}</span>
           <a href="#top">{t.top} ↑</a>
         </footer>
