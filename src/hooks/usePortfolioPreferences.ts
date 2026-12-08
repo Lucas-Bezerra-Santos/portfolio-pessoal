@@ -3,11 +3,10 @@ import type { Language } from '../content/portfolioCopy'
 
 type Theme = 'light' | 'dark'
 
-const LANGUAGE_STORAGE_KEY = 'portfolio-language'
 const THEME_STORAGE_KEY = 'portfolio-theme-v2'
 
 function getInitialLanguage(): Language {
-  return window.localStorage.getItem(LANGUAGE_STORAGE_KEY) === 'en' ? 'en' : 'pt'
+  return window.location.pathname.startsWith('/en') ? 'en' : 'pt'
 }
 
 function getInitialTheme(): Theme {
@@ -15,25 +14,39 @@ function getInitialTheme(): Theme {
 }
 
 export function usePortfolioPreferences() {
-  const [language, setLanguage] = useState<Language>(getInitialLanguage)
+  const [language] = useState<Language>(getInitialLanguage)
   const [theme, setTheme] = useState<Theme>(getInitialTheme)
+  const changeLanguage = (nextLanguage: Language) => {
+    if (nextLanguage === language) return
+    window.location.assign(nextLanguage === 'en' ? '/en/' : '/')
+  }
 
   useEffect(() => {
-    document.documentElement.lang = language === 'pt' ? 'pt-BR' : 'en'
-    document.title =
-      language === 'pt'
-        ? 'Lucas Bezerra dos Santos — Engenharia Full Stack'
-        : 'Lucas Bezerra dos Santos — Full-Stack Software Engineering'
+    const isPortuguese = language === 'pt'
+    const title = isPortuguese
+      ? 'Lucas Bezerra dos Santos — Engenheiro de Software Sênior'
+      : 'Lucas Bezerra dos Santos — Senior Software Engineer'
+    const description = isPortuguese
+      ? 'Lucas Bezerra dos Santos é Engenheiro de Software Sênior, especialista em frontend, React, arquitetura de plataformas educacionais, AWS e observabilidade.'
+      : 'Lucas Bezerra dos Santos is a Senior Software Engineer focused on frontend, React, education platform architecture, AWS, and observability.'
+    const socialDescription = isPortuguese
+      ? 'Engenharia frontend e full stack para modernizar plataformas educacionais em produção. Experiência com React, Node.js, Kotlin, AWS e observabilidade.'
+      : 'Frontend and full-stack engineering for modernizing education platforms in production. Experience with React, Node.js, Kotlin, AWS, and observability.'
 
+    document.documentElement.lang = isPortuguese ? 'pt-BR' : 'en'
+    document.title = title
+    document.querySelector('meta[name="description"]')?.setAttribute('content', description)
+    document.querySelector('meta[property="og:title"]')?.setAttribute('content', title)
     document
-      .querySelector('meta[name="description"]')
-      ?.setAttribute(
-        'content',
-        language === 'pt'
-          ? 'Lucas Bezerra dos Santos — Engenheiro de Software Sênior full stack com experiência em AWS, observabilidade e analytics.'
-          : 'Lucas Bezerra dos Santos — Senior full-stack Software Engineer with experience in AWS, observability, and analytics.'
-      )
-    window.localStorage.setItem(LANGUAGE_STORAGE_KEY, language)
+      .querySelector('meta[property="og:description"]')
+      ?.setAttribute('content', socialDescription)
+    document
+      .querySelector('meta[property="og:locale"]')
+      ?.setAttribute('content', isPortuguese ? 'pt_BR' : 'en_US')
+    document.querySelector('meta[name="twitter:title"]')?.setAttribute('content', title)
+    document
+      .querySelector('meta[name="twitter:description"]')
+      ?.setAttribute('content', socialDescription)
   }, [language])
 
   useEffect(() => {
@@ -44,5 +57,5 @@ export function usePortfolioPreferences() {
     window.localStorage.setItem(THEME_STORAGE_KEY, theme)
   }, [theme])
 
-  return { language, setLanguage, theme, setTheme }
+  return { language, setLanguage: changeLanguage, theme, setTheme }
 }
