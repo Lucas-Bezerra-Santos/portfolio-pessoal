@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://lucas-bezerra-dos-santos-portifolio.vercel.app/sitemap.xml
