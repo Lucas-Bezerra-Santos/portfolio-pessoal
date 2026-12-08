@@ -10,9 +10,9 @@ Profissional responsável por arquitetura e desenvolvimento das interfaces e flu
 
 Profissional que atua tanto nas interfaces quanto em serviços, integrações e outras partes do produto.
 
-### AI Engineer
+### Engenharia assistida por IA
 
-Atuação na criação de aplicações que usam modelos de inteligência artificial e na incorporação de agentes e ferramentas de IA ao desenvolvimento de software.
+Uso de agentes e ferramentas de IA dentro do processo de desenvolvimento, com escopo, especificações, dependências e revisão técnica. No portfólio, esse termo descreve uma prática de engenharia; não declara o cargo de AI Engineer.
 
 ### Microfrontend (MCF)
 
