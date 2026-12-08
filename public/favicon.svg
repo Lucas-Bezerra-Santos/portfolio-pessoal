@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48">
+  <title>Lucas Bezerra</title>
+  <rect width="48" height="48" rx="24" fill="#071d24" />
+  <circle cx="24" cy="24" r="20" fill="none" stroke="#67e5ce" stroke-width="1.5" />
+  <text x="24" y="29" fill="#e4efeb" font-family="Arial,sans-serif" font-size="14" font-weight="700" letter-spacing="-1" text-anchor="middle">LB</text>
+  <circle cx="37" cy="37" r="3" fill="#d8f27b" />
+</svg>
