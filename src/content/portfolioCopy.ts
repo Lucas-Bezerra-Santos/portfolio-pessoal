@@ -9,6 +9,7 @@ export const content = {
     openMenu: 'Abrir menu de navegação',
     closeMenu: 'Fechar menu de navegação',
     role: 'Engenheiro de Software Sênior · Full Stack · Plataformas Educacionais',
+    portraitAlt: 'Retrato de Lucas Bezerra dos Santos',
     headline: 'Modernizo plataformas educacionais',
     headlineAccent: 'em produção.',
     subhead:
@@ -104,6 +105,7 @@ export const content = {
     openMenu: 'Open navigation menu',
     closeMenu: 'Close navigation menu',
     role: 'Senior Software Engineer · Full Stack · Education Platforms',
+    portraitAlt: 'Portrait of Lucas Bezerra dos Santos',
     headline: 'Modernizing education platforms',
     headlineAccent: 'in production.',
     subhead:

@@ -119,9 +119,25 @@
   z-index: 2;
   padding-bottom: 15px;
 }
+.heroIntro {
+  display: flex;
+  align-items: center;
+  gap: 19px;
+  margin-bottom: 26px;
+}
+.heroPortrait {
+  width: 104px;
+  height: 104px;
+  flex: 0 0 104px;
+  object-fit: cover;
+  object-position: center;
+  border: 2px solid color-mix(in srgb, var(--mint) 72%, transparent);
+  border-radius: 50%;
+  box-shadow: 0 0 0 7px color-mix(in srgb, var(--mint) 10%, transparent);
+}
 .heroRole {
   max-width: 630px;
-  margin: 0 0 26px;
+  margin: 0;
   color: var(--mint);
   font-size: 14px;
   font-weight: 700;
@@ -1085,6 +1101,15 @@
     max-width: 540px;
     font-size: 12px;
     line-height: 1.5;
+  }
+  .heroIntro {
+    gap: 17px;
+    margin-bottom: 25px;
+  }
+  .heroPortrait {
+    width: 82px;
+    height: 82px;
+    flex-basis: 82px;
   }
   .heroTitle {
     font-size: clamp(48px, 10vw, 70px);

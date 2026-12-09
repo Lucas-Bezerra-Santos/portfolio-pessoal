@@ -18,14 +18,24 @@ export const PortfolioSections = memo(function PortfolioSections({
     <main id="main">
       <section className={styles.hero} id="top">
         <div className={styles.heroCopy}>
-          <motion.p
-            className={styles.heroRole}
-            initial={reducedMotion ? false : { opacity: 0, x: -18 }}
-            animate={{ opacity: 1, x: 0 }}
-            transition={{ duration: 0.55 }}
-          >
-            {t.role}
-          </motion.p>
+          <div className={styles.heroIntro}>
+            <img
+              className={styles.heroPortrait}
+              src="/lucas-bezerra.png"
+              alt={t.portraitAlt}
+              width="112"
+              height="112"
+              fetchPriority="high"
+            />
+            <motion.p
+              className={styles.heroRole}
+              initial={reducedMotion ? false : { opacity: 0, x: -18 }}
+              animate={{ opacity: 1, x: 0 }}
+              transition={{ duration: 0.55 }}
+            >
+              {t.role}
+            </motion.p>
+          </div>
           <motion.h1
             className={styles.heroTitle}
             initial={reducedMotion ? false : { opacity: 0, y: 24 }}
